@@ -5,6 +5,7 @@ using Pure.Primitives.Abstractions.Guid;
 using Pure.Primitives.Abstractions.String;
 using Pure.Primitives.Random.String;
 using Guid = Pure.Primitives.Guid.Guid;
+using String = Pure.Primitives.String.String;
 
 namespace Pure.Diagram.RelationalModel.HashCodes.Tests;
 
@@ -37,12 +38,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -62,12 +65,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -77,7 +82,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -90,12 +96,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -105,7 +113,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             new DeterminedHash(id),
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -118,12 +127,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -133,7 +144,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             id,
             new DeterminedHash(diagramId),
             label,
-            source
+            source,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -146,12 +158,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -161,7 +175,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             new DeterminedHash(id),
             new DeterminedHash(diagramId),
             label,
-            source
+            source,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -174,12 +189,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -189,7 +206,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             id,
             diagramId,
             new DeterminedHash(label),
-            source
+            source,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -202,12 +220,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -217,7 +237,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             new DeterminedHash(id),
             diagramId,
             new DeterminedHash(label),
-            source
+            source,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -230,12 +251,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -245,7 +268,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             id,
             new DeterminedHash(diagramId),
             new DeterminedHash(label),
-            source
+            source,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -258,12 +282,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -273,7 +299,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             new DeterminedHash(id),
             new DeterminedHash(diagramId),
             new DeterminedHash(label),
-            source
+            source,
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -286,12 +313,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -301,7 +330,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             id,
             diagramId,
             label,
-            new DeterminedHash(source)
+            new DeterminedHash(source),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -314,12 +344,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -329,7 +361,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             new DeterminedHash(id),
             diagramId,
             label,
-            new DeterminedHash(source)
+            new DeterminedHash(source),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -342,12 +375,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -357,7 +392,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             id,
             new DeterminedHash(diagramId),
             label,
-            new DeterminedHash(source)
+            new DeterminedHash(source),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -370,12 +406,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -385,7 +423,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             new DeterminedHash(id),
             new DeterminedHash(diagramId),
             label,
-            new DeterminedHash(source)
+            new DeterminedHash(source),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -398,12 +437,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -413,7 +454,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             id,
             diagramId,
             new DeterminedHash(label),
-            new DeterminedHash(source)
+            new DeterminedHash(source),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -426,12 +468,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -441,7 +485,8 @@ public sealed record DiagramSeriesRelationalModelHashTests
             new DeterminedHash(id),
             diagramId,
             new DeterminedHash(label),
-            new DeterminedHash(source)
+            new DeterminedHash(source),
+            color
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -454,12 +499,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -469,7 +516,504 @@ public sealed record DiagramSeriesRelationalModelHashTests
             id,
             new DeterminedHash(diagramId),
             new DeterminedHash(label),
-            new DeterminedHash(source)
+            new DeterminedHash(source),
+            color
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashDiagramIdHashLabelHashSourceHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(diagramId),
+            new DeterminedHash(label),
+            new DeterminedHash(source),
+            color
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            id,
+            diagramId,
+            label,
+            source,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            diagramId,
+            label,
+            source,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromDiagramIdHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(diagramId),
+            label,
+            source,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashDiagramIdHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(diagramId),
+            label,
+            source,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLabelHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            id,
+            diagramId,
+            new DeterminedHash(label),
+            source,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLabelHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            diagramId,
+            new DeterminedHash(label),
+            source,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromDiagramIdHashLabelHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(diagramId),
+            new DeterminedHash(label),
+            source,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashDiagramIdHashLabelHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(diagramId),
+            new DeterminedHash(label),
+            source,
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            id,
+            diagramId,
+            label,
+            new DeterminedHash(source),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            diagramId,
+            label,
+            new DeterminedHash(source),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromDiagramIdHashSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(diagramId),
+            label,
+            new DeterminedHash(source),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashDiagramIdHashSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            new DeterminedHash(diagramId),
+            label,
+            new DeterminedHash(source),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromLabelHashSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            id,
+            diagramId,
+            new DeterminedHash(label),
+            new DeterminedHash(source),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromIdHashLabelHashSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            new DeterminedHash(id),
+            diagramId,
+            new DeterminedHash(label),
+            new DeterminedHash(source),
+            new DeterminedHash(color)
+        );
+
+        Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceCorrectHashFromDiagramIdHashLabelHashSourceHashColorHash()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            id,
+            diagramId,
+            label,
+            source,
+            color
+        );
+
+        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
+            model
+        );
+        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
+            id,
+            new DeterminedHash(diagramId),
+            new DeterminedHash(label),
+            new DeterminedHash(source),
+            new DeterminedHash(color)
         );
 
         Assert.True(expected.SequenceEqual(actual));
@@ -482,12 +1026,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
@@ -497,10 +1043,63 @@ public sealed record DiagramSeriesRelationalModelHashTests
             new DeterminedHash(id),
             new DeterminedHash(diagramId),
             new DeterminedHash(label),
-            new DeterminedHash(source)
+            new DeterminedHash(source),
+            new DeterminedHash(color)
         );
 
         Assert.True(expected.SequenceEqual(actual));
+    }
+
+    [Fact]
+    public void ProduceDifferentHashForDifferentColor()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+
+        DiagramSeriesRelationalModelHash first = new DiagramSeriesRelationalModelHash(
+            id,
+            diagramId,
+            label,
+            source,
+            new String("#1F77B4")
+        );
+        DiagramSeriesRelationalModelHash second = new DiagramSeriesRelationalModelHash(
+            id,
+            diagramId,
+            label,
+            source,
+            new String("#FF7F0E")
+        );
+
+        Assert.False(first.SequenceEqual(second));
+    }
+
+    [Fact]
+    public void ProduceSameHashForSameColor()
+    {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+
+        DiagramSeriesRelationalModelHash first = new DiagramSeriesRelationalModelHash(
+            id,
+            diagramId,
+            label,
+            source,
+            new String("#1F77B4")
+        );
+        DiagramSeriesRelationalModelHash second = new DiagramSeriesRelationalModelHash(
+            id,
+            diagramId,
+            label,
+            source,
+            new String("#1F77B4")
+        );
+
+        Assert.True(first.SequenceEqual(second));
     }
 
     [Fact]
@@ -510,12 +1109,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         IEnumerable hashEnumerable = new DiagramSeriesRelationalModelHash(model);
@@ -525,6 +1126,7 @@ public sealed record DiagramSeriesRelationalModelHashTests
                 .Concat(new DeterminedHash(model.DiagramId))
                 .Concat(new DeterminedHash(model.Label))
                 .Concat(new DeterminedHash(model.Source))
+                .Concat(new DeterminedHash(model.Color))
         ).GetEnumerator();
 
         bool equal = true;
@@ -549,12 +1151,14 @@ public sealed record DiagramSeriesRelationalModelHashTests
         IGuid diagramId = new Guid();
         IString label = new RandomString();
         IString source = new RandomString();
+        IString color = new RandomString();
 
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             id,
             diagramId,
             label,
-            source
+            source,
+            color
         );
 
         IEnumerable<byte> expectedHash = new DeterminedHash(
@@ -563,6 +1167,7 @@ public sealed record DiagramSeriesRelationalModelHashTests
                 .Concat(new DeterminedHash(model.DiagramId))
                 .Concat(new DeterminedHash(model.Label))
                 .Concat(new DeterminedHash(model.Source))
+                .Concat(new DeterminedHash(model.Color))
         );
 
         Assert.Equal(expectedHash, new DiagramSeriesRelationalModelHash(model));
