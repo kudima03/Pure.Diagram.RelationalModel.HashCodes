@@ -6,6 +6,18 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.2.0.0] — 2026-12-17
+
+### Changed
+
+- **Breaking:** `DiagramSeriesRelationalModelHash` now includes the series `Color` (a `#RRGGBB`
+  hex string), folded in after `Source`. Hashes produced for the same series differ from
+  earlier versions.
+- **Breaking:** Every field-by-field `DiagramSeriesRelationalModelHash` constructor takes a
+  trailing `color` argument, as a raw `IString` or a pre-computed `IDeterminedHash`. The
+  previous four-argument constructors were removed.
+- Updated `Pure.Diagram.RelationalModel.Abstractions` to `0.1.0-preview.3.0.0`.
+
 ## [0.1.0-preview.1.1.0] — 2026-11-11
 
 ### Added
