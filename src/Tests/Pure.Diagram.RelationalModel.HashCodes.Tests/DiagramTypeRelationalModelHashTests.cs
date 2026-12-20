@@ -38,12 +38,11 @@ public sealed record DiagramTypeRelationalModelHashTests
 
         IDiagramTypeRelationalModel model = new DiagramTypeRelationalModel(id, name);
 
-        DiagramTypeRelationalModelHash expected = new DiagramTypeRelationalModelHash(
-            model
+        IEnumerable<byte> expected = new DeterminedHash(
+            _typePrefix.Concat(new DeterminedHash(id)).Concat(new DeterminedHash(name))
         );
-        DiagramTypeRelationalModelHash actual = new DiagramTypeRelationalModelHash(model);
 
-        Assert.True(expected.SequenceEqual(actual));
+        Assert.Equal(expected, new DiagramTypeRelationalModelHash(model));
     }
 
     [Fact]

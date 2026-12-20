@@ -48,14 +48,16 @@ public sealed record DiagramSeriesRelationalModelHashTests
             color
         );
 
-        DiagramSeriesRelationalModelHash expected = new DiagramSeriesRelationalModelHash(
-            model
-        );
-        DiagramSeriesRelationalModelHash actual = new DiagramSeriesRelationalModelHash(
-            model
+        IEnumerable<byte> expected = new DeterminedHash(
+            _typePrefix
+                .Concat(new DeterminedHash(id))
+                .Concat(new DeterminedHash(diagramId))
+                .Concat(new DeterminedHash(label))
+                .Concat(new DeterminedHash(source))
+                .Concat(new DeterminedHash(color))
         );
 
-        Assert.True(expected.SequenceEqual(actual));
+        Assert.Equal(expected, new DiagramSeriesRelationalModelHash(model));
     }
 
     [Fact]
