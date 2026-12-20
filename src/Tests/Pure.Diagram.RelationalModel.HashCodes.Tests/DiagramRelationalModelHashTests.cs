@@ -45,10 +45,15 @@ public sealed record DiagramRelationalModelHashTests
             typeId
         );
 
-        DiagramRelationalModelHash expected = new DiagramRelationalModelHash(model);
-        DiagramRelationalModelHash actual = new DiagramRelationalModelHash(model);
+        IEnumerable<byte> expected = new DeterminedHash(
+            _typePrefix
+                .Concat(new DeterminedHash(id))
+                .Concat(new DeterminedHash(title))
+                .Concat(new DeterminedHash(description))
+                .Concat(new DeterminedHash(typeId))
+        );
 
-        Assert.True(expected.SequenceEqual(actual));
+        Assert.Equal(expected, new DiagramRelationalModelHash(model));
     }
 
     [Fact]
