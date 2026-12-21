@@ -1174,4 +1174,68 @@ public sealed record DiagramSeriesRelationalModelHashTests
 
         Assert.Equal(expectedHash, new DiagramSeriesRelationalModelHash(model));
     }
+
+    [Fact]
+    public void ThrowExceptionOnEquals()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DiagramSeriesRelationalModelHash(
+                new Guid(),
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString()
+            ).Equals(
+                new DiagramSeriesRelationalModelHash(
+                    new Guid(),
+                    new Guid(),
+                    new RandomString(),
+                    new RandomString(),
+                    new RandomString()
+                )
+            )
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DiagramSeriesRelationalModelHash(
+                new Guid(),
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString()
+            ).Equals(new object())
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnGetHashCode()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DiagramSeriesRelationalModelHash(
+                new Guid(),
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString()
+            ).GetHashCode()
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnToString()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DiagramSeriesRelationalModelHash(
+                new Guid(),
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString()
+            ).ToString()
+        );
+    }
 }

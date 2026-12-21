@@ -19,6 +19,8 @@ Deterministic hash code implementations for diagram relational model entities in
 | `DiagramTypeRelationalModelHash` | Id, Name |
 | `DiagramSeriesRelationalModelHash` | Id, DiagramId, Label, Source, Color |
 
+`Equals`, `GetHashCode` and `ToString` throw `NotSupportedException` on every type. Compare hashes byte by byte, for example with `SequenceEqual`.
+
 ## Dependencies
 
 - [`Pure.Diagram.RelationalModel.Abstractions`](https://github.com/kudima03/Pure.Diagram.RelationalModel.Abstractions) — diagram relational model interfaces
