@@ -357,4 +357,19 @@ public sealed record DiagramSeriesRelationalModelHash : IDeterminedHash
     {
         return GetEnumerator();
     }
+
+    public bool Equals(DiagramSeriesRelationalModelHash? other)
+    {
+        throw new NotSupportedException();
+    }
+
+    public override int GetHashCode()
+    {
+        throw new NotSupportedException();
+    }
+
+    public override string ToString()
+    {
+        throw new NotSupportedException();
+    }
 }

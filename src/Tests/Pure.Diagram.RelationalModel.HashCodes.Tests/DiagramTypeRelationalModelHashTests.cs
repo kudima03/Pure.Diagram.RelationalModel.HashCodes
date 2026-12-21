@@ -167,4 +167,53 @@ public sealed record DiagramTypeRelationalModelHashTests
 
         Assert.Equal(expectedHash, new DiagramTypeRelationalModelHash(model));
     }
+
+    [Fact]
+    public void ThrowExceptionOnEquals()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DiagramTypeRelationalModelHash(
+                new Guid(),
+                new RandomString()
+            ).Equals(
+                new DiagramTypeRelationalModelHash(
+                    new Guid(),
+                    new RandomString()
+                )
+            )
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DiagramTypeRelationalModelHash(
+                new Guid(),
+                new RandomString()
+            ).Equals(new object())
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnGetHashCode()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DiagramTypeRelationalModelHash(
+                new Guid(),
+                new RandomString()
+            ).GetHashCode()
+        );
+    }
+
+    [Fact]
+    public void ThrowExceptionOnToString()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new DiagramTypeRelationalModelHash(
+                new Guid(),
+                new RandomString()
+            ).ToString()
+        );
+    }
 }

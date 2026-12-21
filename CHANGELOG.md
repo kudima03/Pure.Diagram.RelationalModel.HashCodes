@@ -6,6 +6,19 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- **Breaking:** Updated `Pure.HashCodes` to `3.0.0`, which hashes strings as UTF-16
+  code units, so every hash value changes. All three hash types produce different
+  bytes than before. Persisted hashes must be recomputed.
+- **Breaking:** `DiagramRelationalModelHash`, `DiagramSeriesRelationalModelHash` and
+  `DiagramTypeRelationalModelHash` now throw `NotSupportedException` from `Equals`,
+  `GetHashCode` and `ToString`. Before, `Equals` with another type or `null` returned
+  `false` and `ToString` returned the type name. Compare hashes byte by byte with
+  `SequenceEqual`.
+
 ## [0.1.0-preview.2.0.0] — 2026-12-17
 
 ### Changed
